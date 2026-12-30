@@ -33,7 +33,45 @@ I learn best by **building, breaking, debugging, and iterating**—whether that 
 <br />
 
 <div align="center">
-  <img src="./assets/engineering-toolkit.svg" alt="Engineering Toolkit — YK Stack" width="100%" />
+  <h3>ENGINEERING TOOLKIT</h3>
+  <p><em>Technologies, hardware platforms, and tools I work with and explore.</em></p>
+
+  <p><strong>Programming Languages</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,ts,js,html,css&theme=dark" alt="C, C++, Python, TypeScript, JavaScript, HTML5, CSS3" />
+  </p>
+
+  <p><strong>Frontend &amp; Web</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express&theme=dark" alt="React, Next.js, Tailwind CSS, Node.js, Express" />
+  </p>
+
+  <p><strong>Databases</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,sqlite&theme=dark" alt="MongoDB, MySQL, PostgreSQL, Firebase, SQLite" />
+  </p>
+
+  <p><strong>Embedded &amp; Robotics</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,ros&theme=dark" alt="Arduino, Raspberry Pi, ROS2" />
+    <br />
+    <img src="https://img.shields.io/badge/ESP32-111115?style=flat-square&logo=espressif&logoColor=DC2626" alt="ESP32" />
+    <img src="https://img.shields.io/badge/NodeMCU-111115?style=flat-square&logo=espressif&logoColor=E4E4E7" alt="NodeMCU" />
+    <img src="https://img.shields.io/badge/PlatformIO-111115?style=flat-square&logo=platformio&logoColor=DC2626" alt="PlatformIO" />
+    <img src="https://img.shields.io/badge/Arduino_IDE-111115?style=flat-square&logo=arduino&logoColor=E4E4E7" alt="Arduino IDE" />
+  </p>
+
+  <p><strong>AI, Vision &amp; Systems</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,linux&theme=dark" alt="PyTorch, TensorFlow, OpenCV, Linux" />
+  </p>
+
+  <p><strong>Dev Tools &amp; Creative</strong></p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,pr&theme=dark" alt="Git, GitHub, VS Code, Figma, Photoshop, Premiere Pro" />
+    <br />
+    <img src="https://img.shields.io/badge/DaVinci_Resolve-111115?style=flat-square&logo=davinciresolve&logoColor=DC2626" alt="DaVinci Resolve" />
+  </p>
 </div>
 
 ---
