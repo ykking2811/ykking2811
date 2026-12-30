@@ -32,13 +32,9 @@ I learn best by **building, breaking, debugging, and iterating**—whether that 
 
 <br />
 
-| Layer | Focus Areas & Tools |
-| :--- | :--- |
-| **Robotics & Control** | Autonomous & mobile bots · Motor drivers · Sensor integration · Navigation logic · Wireless RC |
-| **Embedded & Hardware** | `ESP32` · `Arduino` · `NodeMCU` · `Raspberry Pi` · `OLED (I2C/SPI)` · Circuit prototyping |
-| **Languages & Software** | `C` · `C++` · `Python` · `TypeScript` · `JavaScript` · `HTML/CSS` · APIs & system integration |
-| **AI & Automation** | Machine learning fundamentals · Intelligent automation · AI-assisted workflows & robotics |
-| **Creative Tech** | UI/UX experimentation · Visual identity · Photography · Technical video & communication |
+<div align="center">
+  <img src="./assets/engineering-toolkit.svg" alt="Engineering Toolkit — YK Stack" width="100%" />
+</div>
 
 ---
 
