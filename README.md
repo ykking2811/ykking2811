@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>YK</h1>
-  <p><strong>Building things at the intersection of code and reality.</strong></p>
+  <img src="./assets/header.svg" alt="YK — Building things at the intersection of code and reality." width="100%" />
+  <br /><br />
   <p>Computer Science &amp; Engineering student exploring software, robotics, electronics, and intelligent systems.</p>
 </div>
 
@@ -64,23 +64,6 @@ I learn best by **building, breaking, debugging, and iterating**—whether that 
     <br />
     <img src="https://img.shields.io/badge/DaVinci_Resolve-24292F?style=flat-square&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
   </p>
-</div>
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=ykking2811&show_icons=true&theme=transparent&hide_border=true" alt="ykking2811 GitHub Stats" width="100%" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://streak-stats.demolab.com?user=ykking2811&theme=transparent&hide_border=true" alt="ykking2811 Contribution Streak" width="100%" />
-      </td>
-    </tr>
-  </table>
 </div>
 
 ---
